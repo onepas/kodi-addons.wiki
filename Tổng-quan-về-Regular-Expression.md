@@ -1,4 +1,4 @@
-	# Giới thiệu Regular Expression:
+# Giới thiệu Regular Expression:
 
 Regular expression (Regex) chính là một chuỗi kí tự đặc biệt dùng cho việc mô tả một mẫu tìm kiếm.
 Ví dụ sau sẽ minh họa một vài đặc tả để làm rõ Regex:
